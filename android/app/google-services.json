@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "705667193736",
+    "project_id": "tradpro-academy",
+    "storage_bucket": "tradpro-academy.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:705667193736:android:a1e3ab6bb6d2cc10de383d",
+        "android_client_info": {
+          "package_name": "com.example.trading_course_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDhdK36zfsiCxqwMXuV6W4IIh9zdFWARo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
